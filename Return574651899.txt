@@ -1,0 +1,12 @@
+
+
+Return Bill Details:
+Name: kayosh
+Unique Value: 574651899
+Duration of rent: 2 months
+Kitta Number: 101
+Anna Details of land:  4
+Direction of land:  North
+Location:  Kathmandu
+Land price:  50000
+Total Amount: Rs105000.0
